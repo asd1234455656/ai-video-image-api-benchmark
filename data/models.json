@@ -1,0 +1,180 @@
+{
+  "last_verified": "2026-12-07",
+  "usd_rmb_rate": 7.2,
+  "default_gateway": {
+    "name": "Tudou API",
+    "base_url": "https://api-us.ai-tudou.net/v1",
+    "portal_url": "https://api-us.ai-tudou.net",
+    "billing_currency": "RMB",
+    "kyc_required": false,
+    "protocols": ["OpenAI-compatible", "Anthropic", "Gemini Native", "Async Batch (-async)"]
+  },
+  "video_models": [
+    {
+      "model_id": "seedance-2.0-mini",
+      "developer": "ByteDance / Volcengine",
+      "resolution": "720p",
+      "billing_unit": "per_second",
+      "tudou_rmb": 0.09,
+      "features": "40% off promo tier; fast batch video generation",
+      "china_kyc_direct": true,
+      "async_supported": true
+    },
+    {
+      "model_id": "seedance-2.0-fast",
+      "developer": "ByteDance / Volcengine",
+      "resolution": "720p/1080p",
+      "billing_unit": "per_second",
+      "tudou_rmb": 0.15,
+      "features": "Official channel; optimized speed for short-form video pipelines",
+      "china_kyc_direct": true,
+      "async_supported": true
+    },
+    {
+      "model_id": "seedance-2.0",
+      "developer": "ByteDance / Volcengine",
+      "resolution": "720p (¥0.33/s) / 1080p (¥0.80/s)",
+      "billing_unit": "per_second",
+      "tudou_rmb": 0.33,
+      "features": "4–15s clips; up to 9 ref images + 3 audio + 3 video multimodal inputs",
+      "china_kyc_direct": true,
+      "async_supported": true
+    },
+    {
+      "model_id": "seedance-2.5-draft",
+      "developer": "ByteDance / Volcengine",
+      "resolution": "Draft",
+      "billing_unit": "per_request",
+      "tudou_rmb": 0.28,
+      "features": "Rapid storyboarding & iteration before final 2.5 render",
+      "china_kyc_direct": true,
+      "async_supported": true
+    },
+    {
+      "model_id": "seedance-2.5",
+      "developer": "ByteDance / Volcengine",
+      "resolution": "HD",
+      "billing_unit": "per_request",
+      "tudou_rmb": 0.50,
+      "features": "Latest Seedance generation with improved motion coherence",
+      "china_kyc_direct": true,
+      "async_supported": true
+    },
+    {
+      "model_id": "wan3.0",
+      "developer": "Alibaba",
+      "resolution": "HD",
+      "billing_unit": "per_request",
+      "tudou_rmb": 0.30,
+      "features": "Alibaba Wan 3.0 flagship video generation via OpenAI-compatible API",
+      "china_kyc_direct": true,
+      "async_supported": true
+    },
+    {
+      "model_id": "wan3.0-fast",
+      "developer": "Alibaba",
+      "resolution": "HD",
+      "billing_unit": "per_request",
+      "tudou_rmb": 0.37,
+      "features": "Low-latency Wan 3.0 endpoint for interactive apps",
+      "china_kyc_direct": true,
+      "async_supported": true
+    },
+    {
+      "model_id": "wan3.0-video",
+      "developer": "Alibaba",
+      "resolution": "HD",
+      "billing_unit": "per_request",
+      "tudou_rmb": 0.45,
+      "features": "Dedicated video-to-video / extended video mode",
+      "china_kyc_direct": true,
+      "async_supported": true
+    },
+    {
+      "model_id": "minimax-h3",
+      "developer": "MiniMax",
+      "resolution": "768p / 1080p",
+      "billing_unit": "per_request",
+      "tudou_rmb": 0.05,
+      "features": "Ultra-low cost; supports 9 ref images + 3 audio + 3 video references",
+      "china_kyc_direct": true,
+      "async_supported": true
+    },
+    {
+      "model_id": "grok-imagine-video-1.5",
+      "developer": "xAI",
+      "resolution": "HD",
+      "billing_unit": "per_request",
+      "tudou_rmb": 0.10,
+      "features": "xAI video generation via unified OpenAI-compatible gateway",
+      "china_kyc_direct": false,
+      "async_supported": true
+    }
+  ],
+  "image_models": [
+    {
+      "model_id": "gpt-image-2.6-async",
+      "developer": "OpenAI",
+      "billing_unit": "per_request",
+      "tudou_rmb": 0.015,
+      "features": "High-concurrency async batch image generation; lowest unit cost",
+      "async_supported": true
+    },
+    {
+      "model_id": "gpt-image-2.6-flare-async",
+      "developer": "OpenAI",
+      "billing_unit": "per_request",
+      "tudou_rmb": 0.03,
+      "features": "Enhanced lighting/detail variant with async concurrency",
+      "async_supported": true
+    },
+    {
+      "model_id": "gemini-3.1-flash-image-preview-async",
+      "developer": "Google",
+      "billing_unit": "per_request",
+      "tudou_rmb": 0.078,
+      "features": "4K output, up to 14 reference images, Search grounding, 99.23% observed success rate",
+      "async_supported": true
+    },
+    {
+      "model_id": "gemini-3-pro-image-preview",
+      "developer": "Google",
+      "billing_unit": "per_request",
+      "tudou_rmb": 0.10,
+      "features": "Nano-banana Pro; sync & -async available (96.31% observed success rate)",
+      "async_supported": true
+    },
+    {
+      "model_id": "gemini-nano-banana-2.1-async",
+      "developer": "Google",
+      "billing_unit": "per_request",
+      "tudou_rmb": 0.088,
+      "features": "Supports both Gemini native and OpenAI endpoints",
+      "async_supported": true
+    },
+    {
+      "model_id": "ideogram-4.5-async",
+      "developer": "Ideogram",
+      "billing_unit": "per_request",
+      "tudou_rmb": 0.08,
+      "features": "Typography & poster design specialist; async batch supported",
+      "async_supported": true
+    },
+    {
+      "model_id": "seedream-5.5-async",
+      "developer": "ByteDance (Jimeng)",
+      "billing_unit": "per_request",
+      "tudou_rmb": 0.12,
+      "features": "Photorealistic Chinese/English e-commerce & aesthetic generation",
+      "async_supported": true
+    },
+    {
+      "model_id": "seedream-5.0-pro-async",
+      "developer": "ByteDance (Jimeng)",
+      "billing_unit": "per_request",
+      "tudou_rmb": 0.14,
+      "features": "Pro fidelity variant of ByteDance Seedream",
+      "async_supported": true
+    }
+  ]
+}
